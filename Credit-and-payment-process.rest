@@ -14,6 +14,7 @@ if (actions.server[i].method == "MQTTSendInvoice" || actions.server[i].method ==
 	senderId: socket.sqlUid, // the id who put the order 
   }
   var clientData = actions.server[i].data; // this is the data section that contain order details 
+
   if (actions.server[i].method == "pendingMQTTSendInvoice"){
      // insert the action into DB, and wait for payment complete callback to execute the pending action
   }
