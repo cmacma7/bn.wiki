@@ -17,7 +17,7 @@ if (actions.server[i].method == "MQTTSendInvoice" || actions.server[i].method ==
   var clientData = actions.server[i].data; // this is the data section that contain order details 
 
   if (actions.server[i].method == "pendingMQTTSendInvoice"){
-     // insert the action into DB, and wait for payment complete callback to execute the pending action
+     // insert the action into DB, and wait for payment complete callback to execute the pending action using TBoxSendInvoice just as below 
   }
   else {
     TBoxSendInvoice({gid:data.gid}, data.noteId /*uniqueId*/, JSON.stringify(orderContext), clientData);
