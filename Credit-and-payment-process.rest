@@ -13,6 +13,7 @@ if (actions.server[i].method == "MQTTSendInvoice" || actions.server[i].method ==
 	uid: receivers[0], //  the id who receive the order (in general is the store owner)
 	senderId: socket.sqlUid, // the id who put the order 
   }
+
   var clientData = actions.server[i].data; // this is the data section that contain order details 
 
   if (actions.server[i].method == "pendingMQTTSendInvoice"){
